@@ -1,0 +1,6 @@
+{
+  "name": "Vimal Bhawan",
+  "description": "Pilgrim guesthouse and calm stay near Samundar and the Parasnath (Shri Sammed Shikharji) foothills in Madhuban, Giridih, Jharkhand 825329.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
